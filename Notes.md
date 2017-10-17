@@ -25,3 +25,9 @@ def graphite_fetch(host, target, start, until):
 
 graphite_fetch("18.194.115.67","carbon.agents.b4b64b3c566e-a.*","12:00_20171017", "13:00_20171017")
 ```
+
+# Generate HTML Report
+
+```
+jupyter-nbconvert --execute --to pdf S1\ -\ Importing\ Data.ipynb
+```
