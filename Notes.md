@@ -23,5 +23,5 @@ def graphite_fetch(host, target, start, until):
     response = requests.get(url, verify=False)
     return response.json()
 
-graphite_fetch("172.17.0.2","carbon.agents.b4b64b3c566e-a.*","12:00_20171017", "13:00_20171017")
+graphite_fetch("18.194.115.67","carbon.agents.b4b64b3c566e-a.*","12:00_20171017", "13:00_20171017")
 ```
